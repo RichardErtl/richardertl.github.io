@@ -28,6 +28,12 @@ export const site = {
       scope: 'Median on one machine. Scope and limits in the case study.',
       articleId: 'why-i-stopped-maintaining-shared-state',
     },
+    {
+      value: '72%',
+      label: 'less reviewer time with three low-effort AI reviewers that split the checklist; they found 23 of 50 known defects, one high-effort reviewer 31 and 32 in two runs',
+      scope: 'Median per case, 50 code changes with a known defect, November 2026. Scope and limits in the case study.',
+      articleId: 'three-fast-reviewers-or-one-careful-one',
+    },
   ],
 
   figures: {

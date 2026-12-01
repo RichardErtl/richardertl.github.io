@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="953" viewBox="0 0 400 953" style="display:block;max-width:100%;height:auto" role="img" aria-labelledby="rlp-title rlp-desc">
+<title id="rlp-title">Review lineups: known defects found, reviewer time and findings handed over</title>
+<desc id="rlp-desc">Three small bar charts compare three review lineups, the single reviewer run twice, on 50 code changes with a known defect. Known defects found of 50: single reviewer run 1 31, run 2 32, split team 23, full-list team 27. Mean reviewer time per case in seconds: 177, 180, 47, 61. Findings handed over, unmerged: 146, 141, 160, 265, of which false alarms: 6, 5, 11, 24. The split team is the fastest and finds the fewest defects; the full-list team hands over the most findings.</desc>
+<defs><style>
+text { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #29221B; font-variant-numeric: tabular-nums; }
+.eyebrow { font-size: 11.5px; font-weight: 650; letter-spacing: 0.8px; fill: #62594E; }
+.heading { font-size: 27px; font-weight: 700; letter-spacing: -0.4px; }
+.lede { font-size: 14.5px; fill: #62594E; }
+.colh { font-size: 16.5px; font-weight: 650; }
+.row { font-size: 15px; font-weight: 650; }
+.sub { font-size: 13px; fill: #62594E; }
+.lab { font-size: 13.5px; }
+.val { font-size: 15px; font-weight: 650; }
+.fa { font-size: 13px; font-weight: 400; fill: #62594E; }
+.foot { font-size: 12.5px; fill: #62594E; }
+</style></defs>
+<rect width="400" height="953" fill="#FDFAF3"/>
+<text class="eyebrow" x="20" y="34">50 CODE CHANGES WITH A KNOWN DEFECT</text>
+<text class="heading" x="20" y="68">Faster, but fewer</text>
+<text class="heading" x="20" y="98">defects found</text>
+<text class="lede" x="20" y="126">One high-effort AI reviewer against two teams</text>
+<text class="lede" x="20" y="145">of three low-effort reviewers.</text>
+<line x1="20" y1="164" x2="380" y2="164" stroke="#DED5C6" stroke-width="1"/>
+<rect x="20" y="182" width="12" height="12" rx="3" fill="#008A9E"/>
+<text class="row" x="40" y="193">Single reviewer</text>
+<text class="sub" x="40" y="211">1 reviewer, high effort, run twice</text>
+<rect x="20" y="228" width="12" height="12" rx="3" fill="#C77E14"/>
+<text class="row" x="40" y="239">Split team</text>
+<text class="sub" x="40" y="257">3 reviewers, low effort, split checklist</text>
+<rect x="20" y="274" width="12" height="12" rx="3" fill="#8463B0"/>
+<text class="row" x="40" y="285">Full-list team</text>
+<text class="sub" x="40" y="303">3 reviewers, low effort, full checklist</text>
+<line x1="20" y1="320" x2="380" y2="320" stroke="#DED5C6" stroke-width="1"/>
+<text class="colh" x="20" y="350">Known defects found</text>
+<text class="sub" x="20" y="369">of 50 · more is better</text>
+<line x1="124" y1="379" x2="124" y2="494" stroke="#DED5C6" stroke-width="1"/>
+<text class="lab" x="20" y="398">Single, run 1</text>
+<rect x="124" y="383" width="160" height="20" rx="3" fill="#EFE8DA"/>
+<path d="M124.0 383 H220.2 Q223.2 383 223.2 386 V400 Q223.2 403 220.2 403 H124.0 Z" fill="#008A9E"/>
+<text class="val" x="292" y="398.5">31</text>
+<text class="lab" x="20" y="427">Single, run 2</text>
+<rect x="124" y="412" width="160" height="20" rx="3" fill="#EFE8DA"/>
+<path d="M124.0 412 H223.4 Q226.4 412 226.4 415 V429 Q226.4 432 223.4 432 H124.0 Z" fill="#008A9E"/>
+<text class="val" x="292" y="427.5">32</text>
+<text class="lab" x="20" y="456">Split team</text>
+<rect x="124" y="441" width="160" height="20" rx="3" fill="#EFE8DA"/>
+<path d="M124.0 441 H194.6 Q197.6 441 197.6 444 V458 Q197.6 461 194.6 461 H124.0 Z" fill="#C77E14"/>
+<text class="val" x="292" y="456.5">23</text>
+<text class="lab" x="20" y="485">Full-list team</text>
+<rect x="124" y="470" width="160" height="20" rx="3" fill="#EFE8DA"/>
+<path d="M124.0 470 H207.4 Q210.4 470 210.4 473 V487 Q210.4 490 207.4 490 H124.0 Z" fill="#8463B0"/>
+<text class="val" x="292" y="485.5">27</text>
+<text class="colh" x="20" y="529">Reviewer time per case</text>
+<text class="sub" x="20" y="548">mean seconds · less is better</text>
+<line x1="124" y1="558" x2="124" y2="673" stroke="#DED5C6" stroke-width="1"/>
+<text class="lab" x="20" y="577">Single, run 1</text>
+<path d="M124.0 562 H278.7 Q281.7 562 281.7 565 V579 Q281.7 582 278.7 582 H124.0 Z" fill="#008A9E"/>
+<text class="val" x="289.67466666666667" y="577.5">177 s</text>
+<text class="lab" x="20" y="606">Single, run 2</text>
+<path d="M124.0 591 H280.9 Q283.9 591 283.9 594 V608 Q283.9 611 280.9 611 H124.0 Z" fill="#008A9E"/>
+<text class="val" x="291.87199999999996" y="606.5">180 s</text>
+<text class="lab" x="20" y="635">Split team</text>
+<path d="M124.0 620 H163.0 Q166.0 620 166.0 623 V637 Q166.0 640 163.0 640 H124.0 Z" fill="#C77E14"/>
+<text class="val" x="174.01155555555556" y="635.5">47 s</text>
+<text class="lab" x="20" y="664">Full-list team</text>
+<path d="M124.0 649 H174.9 Q177.9 649 177.9 652 V666 Q177.9 669 174.9 669 H124.0 Z" fill="#8463B0"/>
+<text class="val" x="185.92177777777778" y="664.5">61 s</text>
+<text class="colh" x="20" y="708">Findings handed over</text>
+<text class="sub" x="20" y="727">all 50 cases · unmerged</text>
+<line x1="124" y1="737" x2="124" y2="852" stroke="#DED5C6" stroke-width="1"/>
+<text class="lab" x="20" y="756">Single, run 1</text>
+<rect x="124" y="741" width="82.5" height="20" fill="#008A9E"/>
+<path d="M208.5 741 H210.3 Q212.2 741 212.2 742.811320754717 V759.188679245283 Q212.2 761 210.3 761 H208.5 Z" fill="#29221B"/>
+<text class="val" x="220.1509433962264" y="756.5">146 <tspan class="fa">· 6 false</tspan></text>
+<text class="lab" x="20" y="785">Single, run 2</text>
+<rect x="124" y="770" width="80.1" height="20" fill="#008A9E"/>
+<path d="M206.1 770 H207.6 Q209.1 770 209.1 771.5094339622641 V788.4905660377359 Q209.1 790 207.6 790 H206.1 Z" fill="#29221B"/>
+<text class="val" x="217.1320754716981" y="785.5">141 <tspan class="fa">· 5 false</tspan></text>
+<text class="lab" x="20" y="814">Split team</text>
+<rect x="124" y="799" width="88.0" height="20" fill="#C77E14"/>
+<path d="M214.0 799 H217.6 Q220.6 799 220.6 802 V816 Q220.6 819 217.6 819 H214.0 Z" fill="#29221B"/>
+<text class="val" x="228.60377358490564" y="814.5">160 <tspan class="fa">· 11 false</tspan></text>
+<text class="lab" x="20" y="843">Full-list team</text>
+<rect x="124" y="828" width="143.5" height="20" fill="#8463B0"/>
+<path d="M269.5 828 H281.0 Q284.0 828 284.0 831 V845 Q284.0 848 281.0 848 H269.5 Z" fill="#29221B"/>
+<text class="val" x="292" y="843.5">265 <tspan class="fa">· 24 false</tspan></text>
+<rect x="124" y="859" width="11" height="11" rx="2" fill="#29221B"/>
+<text class="sub" x="142" y="869">dark end = false alarms</text>
+<line x1="20" y1="891" x2="380" y2="891" stroke="#DED5C6" stroke-width="1"/>
+<text class="foot" x="20" y="915">50 cases, one reviewer model · as of November 27, 2026</text>
+<text class="foot" x="20" y="933">Reviewer time excludes judging the findings afterward.</text>
+</svg>
