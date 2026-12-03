@@ -1541,3 +1541,13 @@ body > main {
 .proj .caps + .ln {
   margin-top:18px;
 }
+/* Project case studies: a product screenshot and a full-width diagram inside the prose column. */
+.prose figure.wide img {
+  width:min(100%,640px);
+}
+.prose figure.arch img {
+  width:100%;
+}
+.prose .panel {
+  margin:2.2em 0;
+}

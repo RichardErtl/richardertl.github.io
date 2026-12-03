@@ -29,7 +29,12 @@ const relatedIds = relatedArticles.map((article) => article.id);
 const related = (await getArticles()).filter((article) => relatedIds.includes(article.id));
 ---
 
-<Base title={name} description={summary} current="projects">
+<Base
+  title={name}
+  description={summary}
+  current="projects"
+  image={project.data.social ? `/social/project-${project.id}.png` : undefined}
+>
   <main id="main" class="in">
     <article>
       <div class="ahead">

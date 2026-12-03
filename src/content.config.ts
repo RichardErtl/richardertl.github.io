@@ -66,6 +66,14 @@ const projects = defineCollection({
       })
       .optional(),
     relatedArticles: z.array(reference('articles')).default([]),
+    // Opt-in social preview image of its own, rendered at /social/project-<id>.png.
+    social: z
+      .object({
+        kicker: z.string().min(1),
+        subtitle: z.string().min(1),
+        picture: z.string().startsWith('/'),
+      })
+      .optional(),
   }),
 });
 

@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="652" viewBox="0 0 400 652" role="img" aria-labelledby="archp-title archp-desc" style="display:block;max-width:100%;height:auto">
+  <title id="archp-title">EDULINI system architecture</title>
+  <desc id="archp-desc">A teacher application and a student application, both built with Next.js, sit on a shared core of domain model, exercise types, grading and rendering. Writes go through the repository layer into PostgreSQL, the single source of truth (step 1). After the commit, the change is broadcast to a separate realtime service (step 2), a WebSocket fan-out without database access, which pushes live state to teacher and student clients (step 3). Everything runs in Docker containers with scripted, gated releases and Prometheus and Grafana monitoring.</desc>
+  <defs>
+    <marker id="p-pet" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#2C6068"/>
+    </marker>
+    <marker id="p-amb" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#8A5510"/>
+    </marker>
+    <style>
+      text { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; fill: #29221B; }
+      .t { font-size: 15.5px; font-weight: 650; letter-spacing: -0.2px; }
+      .n { font-size: 13.5px; fill: #62594E; }
+      .tc { font-size: 15.5px; font-weight: 650; letter-spacing: -0.2px; fill: #E3B566; }
+      .nc { font-size: 13.5px; fill: #F5F0E6; }
+      .em { font-size: 13px; font-style: italic; fill: #8A5510; }
+      .eye { font-size: 12px; font-weight: 650; letter-spacing: 1.2px; fill: #62594E; }
+      .lg { font-size: 13.5px; fill: #29221B; }
+      .b { font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+      .w { fill: none; stroke: #2C6068; stroke-width: 1.6; }
+      .r { fill: none; stroke: #8A5510; stroke-width: 1.6; }
+    </style>
+  </defs>
+
+  <rect width="400" height="652" fill="#FDFAF3"/>
+
+  <!-- 3: live state fan-out to both clients -->
+  <path class="r" d="M341 150 V20 H74 V41" marker-end="url(#p-amb)"/>
+  <path class="r" d="M207 20 V41" marker-end="url(#p-amb)"/>
+  <circle cx="341" cy="90" r="10" fill="#8A5510"/><text class="b" x="341" y="94" text-anchor="middle">3</text>
+
+  <!-- applications -->
+  <rect x="16" y="44" width="116" height="62" fill="#F7F3EA" stroke="#2C6068"/>
+  <text class="t" x="74" y="70" text-anchor="middle">Teacher app</text>
+  <text class="n" x="74" y="91" text-anchor="middle">Next.js</text>
+  <rect x="148" y="44" width="116" height="62" fill="#F7F3EA" stroke="#2C6068"/>
+  <text class="t" x="206" y="70" text-anchor="middle">Student app</text>
+  <text class="n" x="206" y="91" text-anchor="middle">Next.js</text>
+
+  <path class="w" d="M74 106 V137" marker-end="url(#p-pet)"/>
+  <path class="w" d="M206 106 V137" marker-end="url(#p-pet)"/>
+
+  <!-- shared core -->
+  <rect x="16" y="140" width="248" height="92" fill="#0E3B43"/>
+  <rect x="22" y="146" width="236" height="80" fill="none" stroke="#E3B566" stroke-opacity="0.5"/>
+  <text class="tc" x="34" y="170">Shared core</text>
+  <text class="nc" x="34" y="194">Domain model · exercise types</text>
+  <text class="nc" x="34" y="213">grading · rendering</text>
+
+  <!-- 2: broadcast after commit -->
+  <path class="r" d="M264 186 H295" marker-end="url(#p-amb)"/>
+  <circle cx="279" cy="166" r="10" fill="#8A5510"/><text class="b" x="279" y="170" text-anchor="middle">2</text>
+
+  <!-- realtime service -->
+  <rect x="298" y="150" width="86" height="170" fill="#FDFAF3" stroke="#8A5510" stroke-dasharray="5 4"/>
+  <text class="t" x="341" y="178" text-anchor="middle">Realtime</text>
+  <text class="t" x="341" y="197" text-anchor="middle">service</text>
+  <text class="n" x="341" y="224" text-anchor="middle">WebSocket</text>
+  <text class="n" x="341" y="242" text-anchor="middle">fan-out</text>
+  <text class="em" x="341" y="276" text-anchor="middle">No database</text>
+  <text class="em" x="341" y="293" text-anchor="middle">access</text>
+
+  <!-- 1: write path -->
+  <path class="w" d="M140 232 V261" marker-end="url(#p-pet)"/>
+  <circle cx="162" cy="247" r="10" fill="#2C6068"/><text class="b" x="162" y="251" text-anchor="middle">1</text>
+
+  <rect x="16" y="264" width="248" height="62" fill="#F7F3EA" stroke="#2C6068"/>
+  <text class="t" x="34" y="290">Repository layer</text>
+  <text class="n" x="34" y="311">Prisma · only path to the data</text>
+
+  <path class="w" d="M140 326 V355" marker-end="url(#p-pet)"/>
+
+  <rect x="16" y="358" width="248" height="62" fill="#E7EFEE" stroke="#2C6068"/>
+  <rect x="16" y="358" width="5" height="62" fill="#E3B566"/>
+  <text class="t" x="34" y="384">PostgreSQL</text>
+  <text class="n" x="34" y="405">Single source of truth</text>
+
+  <!-- infrastructure -->
+  <rect x="16" y="446" width="368" height="104" fill="#F7F3EA" stroke="#DED5C6"/>
+  <text class="eye" x="34" y="472">DEPLOYMENT &amp; MONITORING</text>
+  <text class="n" x="34" y="496">Docker containers</text>
+  <text class="n" x="34" y="516">Scripted, gated releases</text>
+  <text class="n" x="34" y="536">Prometheus and Grafana</text>
+
+  <!-- legend -->
+  <circle cx="26" cy="578" r="8" fill="#2C6068"/><text class="b" x="26" y="582" text-anchor="middle" style="font-size:11px">1</text>
+  <text class="lg" x="42" y="583">Write to PostgreSQL</text>
+  <circle cx="26" cy="604" r="8" fill="#8A5510"/><text class="b" x="26" y="608" text-anchor="middle" style="font-size:11px">2</text>
+  <text class="lg" x="42" y="609">Broadcast after the commit</text>
+  <circle cx="26" cy="630" r="8" fill="#8A5510"/><text class="b" x="26" y="634" text-anchor="middle" style="font-size:11px">3</text>
+  <text class="lg" x="42" y="635">Live state to both clients</text>
+</svg>
