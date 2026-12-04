@@ -8,6 +8,7 @@ const googlePrivacy = 'https://policies.google.com/privacy';
 const dpfList = 'https://www.dataprivacyframework.gov/list';
 const adequacyDecision = 'https://eur-lex.europa.eu/eli/dec_impl/2023/1795/oj';
 const authority = 'https://www.dsb.gv.at/';
+const goatcounterPrivacy = 'https://www.goatcounter.com/help/privacy';
 ---
 
 <Base title="Privacy" noindex>
@@ -15,9 +16,9 @@ const authority = 'https://www.dsb.gv.at/';
     <h1>Privacy</h1>
     <div class="prose">
       <p>
-        This site sets no cookies, uses no analytics or tracking, and has no embedded third-party content. Fonts, images
-        and video come from the same host as the pages. Two things still involve personal data: hosting, and any email
-        you send me.
+        This site sets no cookies and runs no tracking scripts. Fonts, images and video come from the same host as the
+        pages; the one exception is an invisible image that counts visits, described below. Three things involve
+        personal data: hosting, the visitor count, and any email you send me.
       </p>
 
       <h2>Who is responsible</h2>
@@ -44,6 +45,21 @@ const authority = 'https://www.dsb.gv.at/';
         standard contractual clauses.
       </p>
 
+      <h2>Visitor count</h2>
+      <p>
+        To see whether and when the pages are read, each page loads a 1×1 pixel image from GoatCounter, a statistics
+        service operated by Martin Tournoij, Ireland, on servers of Hetzner Online GmbH in Finland and Germany. Like every
+        web request, loading it transmits your IP address, your browser identification and the page address. No script
+        runs and nothing is stored on your device.
+      </p>
+      <p>
+        GoatCounter stores only a count per page and hour. I have switched off the collection of referrers, browser,
+        operating system, screen size, location and language. So that a reload is not counted twice, GoatCounter keeps
+        your IP address and browser identification, linked to a random ID, in memory for up to eight hours; it does not
+        write them to its database. See the <a href={goatcounterPrivacy}>GoatCounter privacy policy</a>.
+      </p>
+      <p>The legal basis is Art. 6(1)(f) GDPR. The legitimate interest is knowing whether the site is read.</p>
+
       <h2>Email</h2>
       <p>
         If you email me, I process your address, your message and any details you include, in order to reply. The legal
@@ -60,7 +76,8 @@ const authority = 'https://www.dsb.gv.at/';
       <h2>Your rights</h2>
       <p>
         You can ask me for access to your data, and for its rectification, erasure, restriction or transfer. A short
-        email is enough. I can only act on data I hold, which means your emails and not GitHub's logs. For those, please
+        email is enough. I can only act on data I hold, which means your emails and not GitHub's logs. The visitor count holds no data
+        that relates to you. For those, please
         contact GitHub.
       </p>
       <p>Where I rely on legitimate interests, you can ask how I weighed them against your interests.</p>
