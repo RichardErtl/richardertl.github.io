@@ -1551,3 +1551,11 @@ body > main {
 .prose .panel {
   margin:2.2em 0;
 }
+/* Visitor-count pixel: loaded, never seen, takes no space. */
+.hit {
+  position:absolute;
+  width:1px;
+  height:1px;
+  opacity:0;
+  pointer-events:none;
+}

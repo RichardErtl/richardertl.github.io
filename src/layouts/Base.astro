@@ -30,6 +30,11 @@ const {
   noindex = false,
 } = Astro.props;
 
+// Visitor count (GoatCounter): one 1x1 image per page, no script, no cookie; public builds only.
+const countUrl = isPublicBuild && import.meta.env.PROD
+  ? `https://richardertl.goatcounter.com/count?p=${encodeURIComponent(Astro.url.pathname)}`
+  : undefined;
+
 const pageTitle = title ? `${title} | ${site.name}` : site.name;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const socialImage = new URL(image, Astro.site);
@@ -102,5 +107,6 @@ const nav = [
         </p>
       </div>
     </footer>
+    {countUrl && <img class="hit" src={countUrl} alt="" width="1" height="1" aria-hidden="true" />}
   </body>
 </html>
