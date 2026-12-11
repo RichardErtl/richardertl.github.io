@@ -37,9 +37,9 @@ export const site = {
   ],
 
   figures: {
-    sessions: '2,000+',
-    spans: '440,000+',
-    asOf: 'As of November 2026',
+    sessions: '2,900+',
+    spans: '630,000+',
+    asOf: 'As of December 2026',
   },
 
   links: {
