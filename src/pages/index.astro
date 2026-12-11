@@ -17,6 +17,9 @@ const results = site.results.filter(
   (result) => !result.articleId || articles.some((article) => article.id === result.articleId),
 );
 const projects = await getProjects();
+// The featured project demo plays right after the introduction.
+const featured = projects.find((project) => project.data.demo?.featured && project.data.demo.video);
+const featuredVideo = featured?.data.demo?.video;
 ---
 
 <Base current="home">
@@ -32,6 +35,36 @@ const projects = await getProjects();
         </ul>
       </div>
     </div>
+
+    {
+      featured && featuredVideo && (
+        <section class="s showcase">
+          <div class="in">
+            <h2 class="sec">{featured.data.name} in action</h2>
+            <div>
+              <p class="mlede">One repair ticket, from agent execution and human decisions to testing and code integration.</p>
+              <figure class="demo wide">
+                <video
+                  controls
+                  preload="none"
+                  playsinline
+                  poster={featuredVideo.poster}
+                  width={featuredVideo.width}
+                  height={featuredVideo.height}
+                  aria-label={featuredVideo.label}
+                >
+                  <source src={featuredVideo.src} type="video/mp4" />
+                  <a href={featuredVideo.src}>{featuredVideo.label}</a>
+                </video>
+              </figure>
+              <p class="ln">
+                <a href={projectHref(featured)}>Explore {featured.data.name} &rarr;</a>
+              </p>
+            </div>
+          </div>
+        </section>
+      )
+    }
 
     <section class="s quote principle">
       <div class="in">
@@ -169,6 +202,11 @@ const projects = await getProjects();
                       {links.github && <a href={links.github}>GitHub</a>}
                       {links.npm && <a href={links.npm}>npm</a>}
                       {links.website && <a href={links.website}>Visit {name}</a>}
+                    </p>
+                  )}
+                  {demo?.featured && (
+                    <p class="ln">
+                      <a href={`${projectHref(project)}#demo`}>Watch the demo &rarr;</a>
                     </p>
                   )}
                 </>

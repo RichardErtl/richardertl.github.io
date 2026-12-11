@@ -43,6 +43,8 @@ const projects = defineCollection({
     capabilities: z.array(z.string()),
     install: z.string().optional(),
     siteFigures: z.boolean().default(false),
+    // One sentence shown between the title and the demo video.
+    lede: z.string().optional(),
     links: z
       .object({
         github: z.url().optional(),
@@ -62,6 +64,10 @@ const projects = defineCollection({
             caption: z.string().optional(),
           })
           .optional(),
+        // Short explanations shown under the video.
+        points: z.array(z.object({ title: z.string().min(1), text: z.string().min(1) })).default([]),
+        // The featured demo also plays on the home page and gets a link in Selected projects.
+        featured: z.boolean().default(false),
         screenshots: z.array(screenshot).default([]),
       })
       .optional(),

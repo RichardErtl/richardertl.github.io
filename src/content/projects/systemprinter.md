@@ -18,13 +18,30 @@ capabilities:
   - Observability and telemetry
   - Human supervision
 siteFigures: true
+lede: I design and operate it myself and use it daily on real coding work.
+demo:
+  featured: true
+  video:
+    src: /videos/systemprinter-demo.mp4
+    poster: /images/projects/systemprinter-demo-poster.webp
+    width: 1920
+    height: 1200
+    label: SystemPrinter demo video, one repair ticket on the control board
+    caption: One repair ticket on the live control board, recorded December 11, 2026. Texts translated, private details replaced, time-lapse marked.
+  points:
+    - title: Execution
+      text: 'A repair ticket runs through fixed stages: accept, prepare, precheck, build, own checks.'
+    - title: Human decisions
+      text: Questions and permission requests reach me as cards with prepared answers.
+    - title: Verification
+      text: The change passes its checks and lands while other sessions keep running.
 relatedArticles:
   - why-i-stopped-maintaining-shared-state
 ---
 
 SystemPrinter is a private system. It is not a downloadable product.
 
-I design and operate it myself and use it daily on real coding work. One example is [EDULINI](/projects/edulini/), a learning platform in classroom use, whose most recent exercise format was built through it. It explores a shift from direct interaction with individual coding agents toward a higher layer of orchestration, control, observability, and decisions. This page covers the concepts and the lessons. The implementation stays private.
+One example of that work is [EDULINI](/projects/edulini/), a learning platform in classroom use, whose most recent exercise format was built through it. It explores a shift from direct interaction with individual coding agents toward a higher layer of orchestration, control, observability, and decisions. This page covers the concepts and the lessons. The implementation stays private.
 
 ## Concepts
 
